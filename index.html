@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utah Rules Reference</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fa;
+      --surface: #ffffff;
+      --text: #173047;
+      --muted: #4a6175;
+      --primary: #0065a4;
+      --primary-dark: #004f82;
+      --border: #d5dee8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1820;
+        --surface: #18242d;
+        --text: #f2f6fa;
+        --muted: #bfd0df;
+        --primary: #64b0e4;
+        --primary-dark: #3e97d6;
+        --border: #2a3d4b;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, var(--primary) 0, var(--primary-dark) 200px, var(--bg) 200px);
+      color: var(--text);
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+
+    .hero, .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero {
+      padding: 28px;
+      margin-top: 12px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h1, h2 {
+      margin: 0 0 12px;
+      line-height: 1.1;
+    }
+
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.15rem; }
+
+    p, li {
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--primary);
+      border: 1px solid var(--border);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    a {
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">Utah Rules Reference</span>
+      <h1>Public legal reference for the Utah Rules of Civil Procedure</h1>
+      <p>
+        Utah Rules Reference is an independent iPhone app that bundles a searchable offline snapshot of the Utah Rules
+        of Civil Procedure for easier reading on mobile devices.
+      </p>
+      <p>
+        This project is not affiliated with, endorsed by, or sponsored by Utah State Courts. It provides public legal
+        information for convenience only and is not legal advice.
+      </p>
+      <div class="links">
+        <a class="button" href="./privacy.html">Privacy Policy</a>
+        <a class="button secondary" href="./support.html">Support</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Source attribution</h2>
+      <p>
+        The app's rules content is sourced from Utah State Courts and should always be verified against the official
+        source before use in any legal matter.
+      </p>
+      <p>
+        Official source:
+        <a href="https://legacy.utcourts.gov/rules/urcp.php">https://legacy.utcourts.gov/rules/urcp.php</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>App highlights</h2>
+      <ul>
+        <li>Offline bundled rules snapshot for fast reading.</li>
+        <li>Search across rule number, title, and full text.</li>
+        <li>Section browsing, bookmarks, and recent-history support.</li>
+        <li>Original-source links and last-fetched timestamps on every rule.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
